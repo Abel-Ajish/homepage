@@ -188,7 +188,13 @@ export const fileIcon = '<svg>...</svg>';
 
 ## Screenshots
 
-![Homepage Screenshot](https://via.placeholder.com/900x400?text=Homepage+Preview)
+![Homepage Screenshot]
+![image](https://github.com/user-attachments/assets/e5701925-7823-4b54-bf5c-a4ac00c101a5)
+![image](https://github.com/user-attachments/assets/147719d4-1f95-4413-a13b-9e4cfdd999f7)
+![image](https://github.com/user-attachments/assets/72b2805c-f79d-457a-ad67-c334a1d1391b)
+
+
+
 
 ---
 
