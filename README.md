@@ -61,7 +61,7 @@ project homepage/
 
 ### 1. Clone the Repository
 ```sh
-git clone <your-repo-url>
+git clone https://github.com/Abel-Ajish/homepage.git
 cd "project homepage/homepage"
 ```
 
@@ -122,8 +122,8 @@ cd "project homepage/homepage"
   // config.js
   export const homepageTitle = 'Jane Doe | Portfolio';
   export const links = [
-    { name: 'GitHub', url: 'https://github.com/janedoe', icon: 'githubIcon' },
-    { name: 'LinkedIn', url: 'https://linkedin.com/in/janedoe', icon: 'linkedinIcon' },
+    { name: 'GitHub', url: 'https://github.com/Abel-Ajish', icon: 'githubIcon' },
+    { name: 'LinkedIn', url: 'https://linkedin.com/in/Abel-Ajish', icon: 'linkedinIcon' },
     { name: 'Blog', url: '/blog/' }
   ];
   export const theme = 'dark';
